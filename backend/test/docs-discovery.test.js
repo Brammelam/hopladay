@@ -35,3 +35,17 @@ test('public discovery leads with the free maximum-time-off v2 contract and labe
   assert.equal(result.optimality.properties.bounds.properties.maxBreakLength.maximum, 366);
   assert.equal(result.optimality.properties.bounds.properties.maxBreaks.maximum, 366);
 });
+
+test('assistant integration from the legacy reference resolves to the anonymous v2 optimizer', async () => {
+  const legacy = await publicFile('api-docs.html');
+  const integration = legacy.split('<h2>Assistant integration</h2>')[1];
+  assert.ok(integration, 'assistant integration section exists');
+  const contractPath = integration.match(/href="\/(openapi[^"/]*\.json)"/)?.[1];
+  assert.ok(contractPath, 'assistant integration links an OpenAPI contract');
+  const contract = JSON.parse(await publicFile(contractPath));
+  assert.equal(new URL(contract.servers[0].url).pathname, '/api/v2');
+  const optimize = contract.paths['/optimize']?.post;
+  assert.ok(optimize, 'the linked contract exposes POST /optimize');
+  assert.ok((optimize.security ?? contract.security).some(requirement => Object.keys(requirement).length === 0), 'anonymous optimization is supported');
+  assert.equal(contract.components.schemas.OptimizationInput.properties.strategy.default, 'maximum_time_off');
+});
