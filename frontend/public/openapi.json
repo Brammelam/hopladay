@@ -3,7 +3,7 @@
   "info": {
     "title": "Hopladay Public Preview API",
     "version": "1.0.0",
-    "description": "Anonymous free-tier vacation suggestions for Monday–Friday workweeks using nationwide Public holidays only. Heuristic one-workday bridges, not a guaranteed global optimum. No account or saved-plan writes. Every query parameter must be a scalar supplied at most once; unknown parameters are rejected. Premium strategies and exports remain restricted. See https://www.hopladay.com/api-docs.html."
+    "description": "Legacy v1 balanced preview for compatibility. For new integrations and maximum-time-off planning, use https://www.hopladay.com/openapi-v2.json (POST /api/v2/optimize). Anonymous free-tier vacation suggestions for Monday–Friday workweeks using nationwide Public holidays only. Heuristic one-workday bridges, not a guaranteed global optimum. No account or saved-plan writes. Every query parameter must be a scalar supplied at most once; unknown parameters are rejected. Premium strategies and exports remain restricted. See https://www.hopladay.com/api-docs.html."
   },
   "servers": [
     {
