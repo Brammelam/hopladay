@@ -1,4 +1,4 @@
-import axios from "axios";
+import { fetchHolidayRows } from "./holidayProvider.js";
 import Holiday from "../models/Holiday.js";
 import { parseISODate, formatDate } from "../utils/dateUtils.js";
 
@@ -40,10 +40,7 @@ function dedupeHolidaysByDate(rows) {
 export async function getHolidaysForYear(year, countryCode = "NO") {
   let apiRows = null;
   try {
-    const response = await axios.get(
-      `https://date.nager.at/api/v3/PublicHolidays/${year}/${countryCode}`
-    );
-    apiRows = response.data;
+    apiRows = await fetchHolidayRows(countryCode, year);
   } catch (err) {
     console.error(" Error fetching holidays from API:", err.message);
   }

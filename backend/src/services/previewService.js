@@ -1,4 +1,4 @@
-import axios from 'axios';
+import { fetchHolidayRows, holidaySourceUrl } from './holidayProvider.js';
 import { generateHolidayPlan } from './plannerService.js';
 import { formatDate, nextDay, parseISODate } from '../utils/dateUtils.js';
 
@@ -19,13 +19,8 @@ export function parsePreviewInput(query) {
   return { country, year: Number(year), availableDays: Number(availableDays), preference, lang };
 }
 
-export function holidaySourceUrl(country, year) {
-  return `https://date.nager.at/api/v3/PublicHolidays/${year}/${country}`;
-}
-
 export async function fetchPreviewHolidays(country, year) {
-  const { data } = await axios.get(holidaySourceUrl(country, year), { timeout: 8000, maxContentLength: 1000000, maxRedirects: 0 });
-  return data;
+  return fetchHolidayRows(country, year);
 }
 
 export function normalizePublicHolidays(rows, country, year) {

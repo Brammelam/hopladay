@@ -1,5 +1,5 @@
-import axios from 'axios';
-import { PREVIEW_COUNTRIES, holidaySourceUrl } from './previewService.js';
+import { PREVIEW_COUNTRIES } from './previewService.js';
+import { fetchHolidayRows, holidaySourceUrl } from './holidayProvider.js';
 
 function invalidInput(message) {
   return Object.assign(new Error(message), { status: 400, code: 'INVALID_INPUT' });
@@ -36,8 +36,7 @@ export function normalizeHolidayCatalog(rows, year, country) {
 }
 
 async function fetchRows(year, country) {
-  const response = await axios.get(holidaySourceUrl(country, year), { timeout: 8000, maxContentLength: 1000000, maxRedirects: 0 });
-  return response.data;
+  return fetchHolidayRows(country, year);
 }
 
 export function createHolidayCatalog({ fetchRows: fetch = fetchRows, now = Date.now } = {}) {

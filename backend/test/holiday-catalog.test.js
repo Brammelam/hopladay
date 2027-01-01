@@ -25,7 +25,7 @@ test('explicit subdivision includes its own dates and national dates only', asyn
   assert.deepEqual(result.holidays.map(h => h.date), ['2027-01-01', '2027-01-06']);
   assert.equal(result.source.scope, 'national-and-selected-region');
   assert.equal(result.source.region, 'DE-BY');
-  assert.match(result.source.url, /PublicHolidays\/2027\/DE$/);
+  assert.match(result.source.url, /api\/v4\/Holidays\/DE\/2027$/);
   for (const region of ['DE-XX', 'NO-03', '', 42]) {
     await assert.rejects(load(2027, 'DE', region), err => err.status === 400 && err.code === 'INVALID_INPUT');
   }
