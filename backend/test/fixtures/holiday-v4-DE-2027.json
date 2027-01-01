@@ -1,0 +1,238 @@
+{
+  "country": "DE",
+  "year": 2027,
+  "sourceUrl": "https://nagerholidays.com/api/v4/Holidays/DE/2027",
+  "retrievedAt": "2027-01-01T09:13:29.567026+00:00",
+  "rows": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Epiphany",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BW",
+        "DE-BY",
+        "DE-ST"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "name": "International Women's Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BE",
+        "DE-MV"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Easter Sunday",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BB"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Ascension Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-05-16",
+      "name": "Pentecost",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BB"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Whit Monday",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-05-27",
+      "name": "Corpus Christi",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BW",
+        "DE-BY",
+        "DE-HE",
+        "DE-NW",
+        "DE-RP",
+        "DE-SL"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Assumption Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-SL"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-09-20",
+      "name": "World Children's Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-TH"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-10-03",
+      "name": "German Unity Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-10-31",
+      "name": "Reformation Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BB",
+        "DE-MV",
+        "DE-SN",
+        "DE-ST",
+        "DE-TH",
+        "DE-HB",
+        "DE-HH",
+        "DE-NI",
+        "DE-SH"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-11-01",
+      "name": "All Saints' Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-BW",
+        "DE-BY",
+        "DE-NW",
+        "DE-RP",
+        "DE-SL"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-11-17",
+      "name": "Repentance and Prayer Day",
+      "countryCode": "DE",
+      "nationalHoliday": false,
+      "subdivisionCodes": [
+        "DE-SN"
+      ],
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    },
+    {
+      "date": "2027-12-26",
+      "name": "St. Stephen's Day",
+      "countryCode": "DE",
+      "nationalHoliday": true,
+      "subdivisionCodes": null,
+      "holidayTypes": [
+        "Public"
+      ]
+    }
+  ]
+}

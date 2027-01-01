@@ -41,7 +41,7 @@ test('anonymous preview has exact leave dates, transparent totals and a reproduc
   }
   assert.equal(new URL(body.previewUrl).pathname, '/en/preview');
   assert.equal(new URL(body.previewUrl).searchParams.get('availableDays'), '20');
-  assert.match(body.source.url, /PublicHolidays\/2027\/NO$/);
+  assert.match(body.source.url, /api\/v4\/Holidays\/NO\/2027$/);
   assert.ok(!JSON.stringify(body).includes('userId'));
   assert.ok(!JSON.stringify(body).includes('_id'));
 });
